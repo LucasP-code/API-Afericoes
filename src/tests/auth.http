@@ -1,9 +1,11 @@
-@url = http://localhost:8080
+@url = https://sinister-goblin-g4xjxwvrrqx2wq4w-8080.app.github.dev
 
 POST {{url}}/auth
 Content-Type: application/json
 
 {
-    "nome_de_usuario": "admin",
-    "senha": "admin"
+    "nomeDeUsuario": "admin",
+    "senha": "root"
 }
+
+token:eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJBUEkgQWZlcmljYW9lcyIsInN1YiI6ImFkbWluIiwiZXhwIjoxNzYyMjEwNjUyfQ.UJCOy2rk5WeSu0OW7gLEnt_n8s3McgCJbtZrJp1WFOU
